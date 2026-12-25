@@ -38,3 +38,5 @@ page locators and actions from test scenarios.
 - Total executions: 19
 - Passed: 19
 - Failed: 0
+
+<img width="132" height="26" alt="Ekran Resmi 2026-12-23 19 44 34" src="https://github.com/user-attachments/assets/f6a62792-558a-4445-b388-dde8d956df1b" />
