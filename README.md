@@ -20,7 +20,28 @@ UI and API Automation Testing Project using Selenium and Rest Assured.
 - API Automation Testing
 - Functional Testing
 
+## UI Test Scenarios
 
+- Register User
+- Login with Valid Credentials
+- Login with Invalid Credentials
+- Logout User
+- Search Product
+- Verify Product Details
+- Add Product to Cart
+- Remove Product from Cart
+
+## API Test Scenarios
+
+- GET All Products
+- POST All Products (Unsupported Method)
+- GET All Brands
+- Search Product
+- Search Product without Parameter
+- Verify Valid Login
+- Create Account
+- Delete Account
+  
 ## Framework Design
 
 Page Object Model (POM) is used to separate
